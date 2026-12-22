@@ -15,9 +15,9 @@
     "title": "Minimalist Bedroom",
     "category": "Bedroom",
     "images": [
-      "/Renders/MBR_1.jpeg",
-      "/Renders/MBR_2.jpeg",
       "/Renders/MBR_4.jpeg",
+      "/Renders/MBR_2.jpeg",
+      "/Renders/MBR_1.jpeg",
       "/Renders/GBR_1.jpeg",
       "/Renders/GBR_1.jpeg"
     ]
@@ -39,14 +39,6 @@
     "images": [
       "/Renders/D_2.jpeg",
       "/Renders/D_3.jpeg"
-    ]
-  },
-  {
-    "id": 5,
-    "title": "Home Office",
-    "category": "Office",
-    "images": [
-      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=80"
     ]
   }
 ]

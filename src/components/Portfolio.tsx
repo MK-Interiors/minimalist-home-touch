@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import imagesData from "../portfolioImages.json";
 
 export const Portfolio = () => {
-  const projects = imagesData;
+  const projects = imagesData.slice(0, 4);
   const [openGallery, setOpenGallery] = useState<null | number>(null);
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -28,11 +28,17 @@ export const Portfolio = () => {
             A curated collection of elegant interiors crafted with warmth, precision, and timeless aesthetics.
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          {projects.slice(0, 4).map((project) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6 sm:gap-8">
+          {projects.map((project) => (
             <div
               key={project.id}
-              className={`group cursor-pointer ${project.id === 1 ? "md:col-span-2 lg:col-span-2" : ""}`}
+              className={`group cursor-pointer ${
+                project.id === 1
+                  ? "md:col-span-2 lg:col-span-4"
+                  : project.id === 2
+                  ? "lg:col-span-2"
+                  : "lg:col-span-3"
+              }`}
             >
               <div
                 className="relative overflow-hidden rounded-[28px] shadow-[0_10px_35px_rgba(0,0,0,0.12)] group-hover:shadow-[0_18px_45px_rgba(0,0,0,0.22),0_0_25px_rgba(212,175,55,0.18)] group-hover:-translate-y-2 transition-all duration-500 border border-white/20 group-hover:border-[#f3d08b]/40"
