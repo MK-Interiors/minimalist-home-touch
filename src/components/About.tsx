@@ -33,7 +33,7 @@ export const About = () => {
   const stats = [
     {
       icon: <Users size={24} />,
-      number: 200,
+      number: 150,
       suffix: "+",
       label: "Happy Clients"
     },
