@@ -29,7 +29,7 @@ export const Portfolio = () => {
           </p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-          {projects.slice(0, 5).map((project) => (
+          {projects.slice(0, 4).map((project) => (
             <div
               key={project.id}
               className={`group cursor-pointer ${project.id === 1 ? "md:col-span-2 lg:col-span-2" : ""}`}
