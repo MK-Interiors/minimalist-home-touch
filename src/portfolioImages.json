@@ -5,6 +5,7 @@
     "category": "Living Room",
     "images": [
       "/Renders/LR_3.jpeg",
+      "/Renders/LR_4.jpeg",
       "/Renders/LR_5.jpeg",
       "/Renders/LR_2.jpeg",
       "/Renders/LR_1.jpeg"
@@ -19,7 +20,10 @@
       "/Renders/MBR_2.jpeg",
       "/Renders/MBR_1.jpeg",
       "/Renders/GBR_1.jpeg",
-      "/Renders/GBR_1.jpeg"
+      "/Renders/GBR_1.jpeg",
+      "/Renders/CBR_1.jpeg",
+      "/Renders/CBR_2.jpeg",
+      "/Renders/CBR_3.jpeg"
     ]
   },
   {
@@ -27,6 +31,7 @@
     "title": "Modular Kitchen",
     "category": "Kitchen",
     "images": [
+      "/Renders/K_4.jpeg",
       "/Renders/K_1.jpeg",
       "/Renders/K_2.jpeg",
       "/Renders/K_3.jpeg"
@@ -37,6 +42,7 @@
     "title": "Elegant Dining Room",
     "category": "Dining Room",
     "images": [
+      "/Renders/D_1.jpeg",
       "/Renders/D_2.jpeg",
       "/Renders/D_3.jpeg"
     ]
