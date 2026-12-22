@@ -179,10 +179,10 @@ const [formData, setFormData] = useState({
 </div>
 
 <a
-  href="tel:+919963977753"
+  href="tel:+919490567883"
   className="mt-1 text-[15px] leading-[1.8] text-[#5f5a54] hover:text-[#b88a28] transition-colors duration-300"
 >
-  +91 9963977753
+  +91 9490567883 
 </a>
 
       </div>
@@ -225,7 +225,7 @@ const [formData, setFormData] = useState({
   rel="noopener noreferrer"
   className="text-[15px] leading-[1.8] text-[#5f5a54] hover:text-[#b88a28] transition-colors duration-300"
 >
-  Raghava Towers, Madinaguda,
+  Raghava Towers, Madeenaguda,
   Hyderabad - 500049, TS
 </a>
       </div>
@@ -239,16 +239,16 @@ const [formData, setFormData] = useState({
 
       <div>
         <div className="text-[18px] font-semibold text-[#1f1a17] mb-2">
-          Branch Office
+          Workshop Address
         </div>
 
         <a
-  href="https://maps.google.com/?q=HUDA+Complex+Vanasthalipuram+Hyderabad"
+  href="https://maps.app.goo.gl/RPhjq1AzbPBiDaPU7"
   target="_blank"
   rel="noopener noreferrer"
   className="text-[15px] leading-[1.8] text-[#5f5a54] hover:text-[#b88a28] transition-colors duration-300"
 >
-  HUDA Complex, Vanasthalipuram,
+  Hayathnagar,
   Hyderabad - 500070, TS
 </a>
       </div>
